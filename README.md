@@ -32,7 +32,8 @@ The dashboard aims to present a clear and user-friendly interface for business s
 
 
 ## Screenshot
-![Dashboard Screenshot](<img width="1840" height="1062" alt="Screenshot 2025-09-25 195527" src="https://github.com/user-attachments/assets/5bd8a569-05f7-4495-a52c-44acf8227d93" />)
+<img width="1840" height="1062" alt="Screenshot 2025-09-25 195527" src="https://github.com/user-attachments/assets/dc9ec8b6-8aac-499a-99e1-5b8cf7912de8" />
+
 
 ## Usage Instructions
 - Use slicers to filter the data by product category, year, or payment mode.
